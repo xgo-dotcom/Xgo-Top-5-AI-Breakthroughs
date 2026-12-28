@@ -69,3 +69,11 @@ One file, works offline, no account, no subscription, US$19 one-off. Simple, rea
 - The same caution applies to the other breakthroughs: check the original sources the video cites (Anthropic, OpenAI, Google DeepMind, the Financial Times, SpaceX / FCC filings, Neuralink, Terence Tao, Scott Aaronson, and the researchers' own posts and papers) before repeating any claim as fact.
 - Original summaries, inspired by the video *Top 5 AI Breakthroughs of December* — this guide does not copy the video's script or text.
 - No guarantee, and no claim to beat any big news or course platform on capability, scale, or speed. Dates are the last two weeks before 1 December 2026, as reported by the video.
+
+
+## New specifications v1000.0 (28 Dec 2026)
+- Phone-first responsive, dark terminal professional, left-hand scrolling icon rail, every button works.
+- Honest demo/starter limits stated in-app; local/offline-first and privacy where relevant.
+- How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
+- Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
+- © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
