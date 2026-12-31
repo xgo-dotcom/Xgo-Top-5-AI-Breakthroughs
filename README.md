@@ -1,6 +1,6 @@
 # Xgo Top 5 AI Breakthroughs of December — Something New to Learn
 
-**US$19 one-off — v1.3.2**
+**A$20/month subscription — v1.3.2**
 
 **What's new in v1.3.2 (Dec 2026):** Google Gemini (hosted) documented in a new `GEMINI.md` and in `config.example.json` — the correct `generateContent` API, `gemini-3.8-flash`, base `https://generativelanguage.googleapis.com/v1beta`, with an empty placeholder key only. Gemini 3 update: default model `gemini-3.8-flash`, pro option `gemini-3-pro`. This guide itself still runs fully offline and connects to nothing; Gemini is for buyers who want to try a frontier model themselves with their own key from Google AI Studio.
 
@@ -54,13 +54,13 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 
 Honest limits: this guide does **not** beat Gemini on raw capability,
 model size, or scale. It is a learning guide, not a model. Xgo
-wins on being a clear, simple, one-off guide you can learn from, with
+wins on being a clear, simple, subscription guide you can learn from, with
 the checking notes included. Live Gemini answers cost whatever Google
 charges under your account, and they need the internet.
 
 ## Why Xgo
 
-One file, works offline, no account, no subscription, US$19 one-off. Simple, readable, yours to keep. It does not beat big news or course platforms on scale or speed — it wins on being a clear, honest guide you can learn from, with the checking notes included.
+One file, works offline, no account, A$20/month subscription. Simple, readable, yours to keep. It does not beat big news or course platforms on scale or speed — it wins on being a clear, honest guide you can learn from, with the checking notes included.
 
 ## Honest limits — read this
 
@@ -77,3 +77,38 @@ One file, works offline, no account, no subscription, US$19 one-off. Simple, rea
 - How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+
+## Testing
+
+With Node.js installed, run `node test.js` from this package folder. All checks should pass before any change is merged. Changes are ask-first and pull-request only, and only moelzy merges.
+
+## Add to your phone Home Screen
+
+Open this package's `index.html` in your phone browser, then use **Add to Home Screen** (iPhone Safari: Share button; Android Chrome: browser menu) to keep an Xgo shortcut with the rest of your apps. This is a browser shortcut, not an App Store or Google Play install: it opens the same page, needs the file or hosted page to stay where it is, and does not change the honest demo/starter limits above. It never asks for your password, card details or one-time codes.
+
+
+## Files (21 top-level entries)
+
+`.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `404.html` · `API.md` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODE_OF_CONDUCT.md` · `CODEOWNERS` · `config.example.json` · `CONTRIBUTING.md` · `GEMINI.md` · `index.html` · `LICENSE` · `PRIVACY.md` · `README.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` · `top5-ai-breakthroughs.html`
+
+The app/demo files are the starting point; the support, privacy, security, licence, changelog and GitHub permission files explain the honest demo/starter limits and how to get help. Ask first / pull request only / only moelzy merges; never send passwords, card details or one-time codes. Where a subscription is shown, pay only through the official Stripe checkout link in this README (PayPal only once the owner confirms it is live).
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo Top 5 AI Breakthroughs uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: GEMINI.md — Google Gemini (hosted) for buyers who want to try a frontier model themselves with their own….
